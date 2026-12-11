@@ -6,7 +6,7 @@
 
 - My name is Vladislav (Владислав) aka `ve3xone` aka `vlad288583`
 - Student and backend dev (`Java`, `Python`, `C++`, `C#`,  and a little bit `Kotlin`)
-- I'm currently living in **Yekaterinburg, Russia**
+- I'm currently living in **Germany**
 - My main language is Russian, but I also know **English** and **German**.
   
 </p></details>
